@@ -1,6 +1,8 @@
-Building off of this template:
+Creating new R package repos using the ihmeuw demographics packageTemplate
+
+## Building off of this template:
 * [What needs to be updated from the template for each new package?](https://github.com/ihmeuw-demographics/packageTemplate/wiki/What-needs-to-be-updated-from-the-template-for-each-new-package%3F)
 * [Other potentially useful R package additions](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Other-potentially-useful-R-package-additions)
 
-How this template was created:
+## How this template was created:
 * [Steps to create packageTemplate](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Steps-to-create-packageTemplate)
