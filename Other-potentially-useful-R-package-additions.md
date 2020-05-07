@@ -7,9 +7,8 @@ Add Stan infrastructure to an already existing package
 rstantools::use_rstan()
 ```
 
-This should print out a message to add some lines to the NAMESPACE. But since we use Roxygen to update our NAMESPACE we instead can add the imports to the overall package documentation. 
+This should print out a message to add some lines to the NAMESPACE. But since we use Roxygen to update our NAMESPACE we instead can add the imports to one of the Roxygen documentation sections. 
 
-Add these lines to `packageTemplate/R/packageTemplate.R`
 ```
 #' @import Rcpp
 #' @import methods
