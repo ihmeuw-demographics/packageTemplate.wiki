@@ -36,9 +36,9 @@ devtools::load_all()
 
 ## TMB
 
-[TMB](https://kaskr.github.io/adcomp/Introduction.html) is another statistical modeling software that is used in our demographics packages.
+[TMB](https://kaskr.github.io/adcomp/Introduction.html) is another statistical modeling software that is used in our demographics packages. It has a smaller userbase and less documentation compared to Stan but is really fast for models where the Laplace approximation is appropriate. 
 
-To add TMB infrastructure to an already existing package we can use the [TMBtools package](https://github.com/mlysy/TMBtools).
+To add TMB infrastructure to an already existing package we can use the [TMBtools package](https://github.com/mlysy/TMBtools). TMBtools is a really useful package that was recently developed to combine a bunch of best practices that were scattered around on different TMB github issues, stackoverflow etc.
 
 ```
 TMBtools::use_tmb()
@@ -55,6 +55,6 @@ The main TMB model file is located at `packageTemplate/src/TMB/packageTemplate_T
 
 ### Makevars file for Stan and/or TMB
 
-The last thing to note is the [src/Makevars](http://r-pkgs.had.co.nz/src.html#make) which for most R packages you don't actually need. Both `rstantools` and `TMBtools` add one that is just fine to use if you are using just one of Stan or TMB, but if you are using both than you need to edit the Makevars file by hand to combine them.
+The last thing to note is the [src/Makevars file](http://r-pkgs.had.co.nz/src.html#make) which for most R packages you don't actually need. Both `rstantools` and `TMBtools` add one that is just fine to use if you are using just one of Stan or TMB, but if you are using both than you need to edit the Makevars file by hand to combine them.
 
 You can see the [ihmeuw-demographics/popMethods](https://github.com/ihmeuw-demographics/popMethods) one for an example.
