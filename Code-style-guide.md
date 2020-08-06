@@ -33,7 +33,7 @@ do_something_very_complicated("that", requires, many, arguments,
                               )
 ```
 
-### Internal structure
+## Internal structure
 
 Use commented lines of `-` to break up your file into chunks. In Rstudio, `ctrl` + `shift` + `r` can be used to create a new section like this.
 
@@ -63,10 +63,33 @@ Use the [assertable](https://cran.r-project.org/web/packages/assertable/index.ht
 
 # Function names
 
+For `ihmeuw-demographics` packages, use this guide for standardization of function names:
+
+**agg_*** for aggregation functions
+
+**scale_*** for scaling functions
+
+**gen_*** for functions that append a new column to a data.table
+
+*_to_* for functions that calculate conversions between one metric and another in vector form
+
 # Helper functions
 
 # Data formatting
 
+Data is always expected to be in "long" format with variables describing each unique row in the dataset.
+
+Categorical variables
+* Divide data into discrete categories
+* Examples: location, sex, race, income groupings
+
+Numeric interval variables
+* Divide data into numeric intervals. There are additional expectations we have about these variables like the intervals should be contiguous, non-overlapping and/or start or end at a certain value.
+* Requires two columns to describe each interval, columns should be suffixed with "_start" and "_end" respectively.
+* Examples: age_start and age_end, year_start and year_end.
+
 # Equations
 
 # Using `data.table` in R packages
+
+Columns of `data.table`s used in R functions must be specified in a `R/globals.R` file in order to pass R CMD checks. [Here's](https://github.com/ihmeuw-demographics/lifetableUtils/blob/master/R/00_globals.R) an example from lifetableUtils.
