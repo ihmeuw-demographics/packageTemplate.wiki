@@ -12,6 +12,8 @@ An R package has the following structure:
 - `tests` : where tests live. See tests section of this wiki for more.
 - `vignettes` : where `.Rmd` markdown files live for package vignettes.
 - `inst` : installed files. Not used frequently. For more details, go [here](http://r-pkgs.had.co.nz/inst.html).
+- `data` : for `.rds` data files if you've included example data in your package.
+- `data-raw` : for code that generates `.rds` data files if you've included example data in your package.
 - `.github` : github actions.
 - `.Rbuildignore` : which files should be ignored when the package is built?
 - `.gitignore` : which files should be ignored by git?
