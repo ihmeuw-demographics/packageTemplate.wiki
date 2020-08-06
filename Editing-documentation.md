@@ -67,3 +67,14 @@ as appropriate.
 - When referencing possible function argument values use single quotes. 'example_arg_value'.
 - When combining the function arguments and their values do something like '`col_stem`_start'.
 - When defining argument provide the input type (see formatting in addition example above).
+
+# pkgdown site
+
+A [pkgdown](https://pkgdown.r-lib.org/) site is a website compiled to summarize and interface with your R package, it's directory, and vignettes. Our repositories use github actions to regularly deploy the updated pkgdown site everytime the master branch of a repo is updated. The url of the deployed site is https://ihmeuw-demographics.github.io/<package_name>.
+
+When you are developing a package in Rstudio, use:
+
+- `pkgdown::build_reference()` to build the documentation for functions, data, etc. that is saved in the `man` directory
+- `pkgdown::build_articles()` to build the vignettes
+- `pkgdown::build_site()` to build the complete site
+- `pkgdown::preview_site()` to just preview the site after it has already been built
