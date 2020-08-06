@@ -1,6 +1,6 @@
 0. Create a feature branch for your additions
 1. Create a new `.R` file in the `R` directory
-2. Write out your function with complete [documentation](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Editing-documentation) and according to our [style guide]()
+2. Write out your function with complete [documentation](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Editing-documentation) and according to our [style guide](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Code-style-guide)
 3. Create and run [tests](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Creating-tests), debug as needed
 4. Optional: create a [vignette](http://r-pkgs.had.co.nz/vignettes.html) to describe your function, when you would use it, and some context or examples
 5. Knit the documentation (`devtools::document()`)
