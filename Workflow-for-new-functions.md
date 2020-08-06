@@ -4,7 +4,9 @@
 3. Create and run [tests](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Creating-tests), debug as needed
 4. Optional: create a [vignette](http://r-pkgs.had.co.nz/vignettes.html) to describe your function, when you would use it, and some context or examples
 5. Knit the documentation (`devtools::document()`)
-6. Check the package (`Build > Check Package`)
+6. Check the package (`devtools::check()` or `Build > Check Package`)
+  - Goal: 0 errors, 0 warnings, 0 notes
+  - The [package check](http://r-pkgs.had.co.nz/check.html#:~:text=R%20CMD%20check%20is%20the,%2B%20Shift%20%2B%20E%20in%20RStudio.) includes all tests, including testing that function examples work, spell-check, formatting, and more
 7. Submit a pull request on [github](http://r-pkgs.had.co.nz/git.html)
 8. Merge your PR into the master branch. This will trigger the github action checks and evaluation of test coverage. The pkgdown site will also be automatically updated.
 9. Propagate changes to `docker-base` and/or `docker-internal`.
