@@ -92,4 +92,4 @@ Numeric interval variables
 
 # Using `data.table` in R packages
 
-Columns of `data.table`s used in R functions must be specified in a `R/globals.R` file in order to pass R CMD checks. [Here's](https://github.com/ihmeuw-demographics/lifetableUtils/blob/master/R/00_globals.R) an example from lifetableUtils.
+Columns of `data.table`s used in R functions must be specified in a `R/globals.R` file in order to pass R CMD checks. [Here's](https://github.com/ihmeuw-demographics/demCore/blob/master/R/00_globals.R) an example from `demCore`.
