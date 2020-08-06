@@ -11,5 +11,6 @@ Creating new R package repos using the ihmeuw demographics packageTemplate
 * [Package contents](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Package-contents)
 * [Editing documentation](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Editing-documentation)
 * [Creating tests](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Creating-tests)
+* [Including data](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Including-data)
 * Workflow for new functions
 * Code style guide
