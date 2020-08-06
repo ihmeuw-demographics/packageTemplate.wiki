@@ -49,7 +49,9 @@ Other useful expectations that are often used are:
 
 # Running tests
 
-Once you are ready to run the tests you can use `devtools::test()`, or use the Rstudio user interface to `Build > Test Package`.
+Once you are ready to run the tests you can use `devtools::test()`, or use the Rstudio user interface to `Build > Test Package`, to test the whole package. This runs all tests in the `tests` directory.
+
+While you are developing new tests, it may also be helpful to run a single test, instead of testing the whole package. You can run bits of a test file interactively the same way you would with any R code.
 
 # More details
 
