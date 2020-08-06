@@ -8,6 +8,7 @@
   - Goal: 0 errors, 0 warnings, 0 notes
   - The [package check](http://r-pkgs.had.co.nz/check.html#:~:text=R%20CMD%20check%20is%20the,%2B%20Shift%20%2B%20E%20in%20RStudio.) includes all tests, including testing that function examples work, spell-check, formatting, and more
 7. Submit a pull request on [github](http://r-pkgs.had.co.nz/git.html)
+  - Get at least 1 approval, and repeat any of the above steps as appropriate
 8. Merge your PR into the master branch. This will trigger the github action checks and evaluation of test coverage. The pkgdown site will also be automatically updated.
 9. Propagate changes to `docker-base` and/or `docker-internal`.
 10. Differences in development locally (package dependencies) vs in container
