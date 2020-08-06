@@ -9,7 +9,7 @@ Creating new R package repos using the ihmeuw demographics packageTemplate
 
 ## Guide to R package development:
 * [Package contents](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Package-contents)
-* Editing documentation
+* [Editing documentation](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Editing-documentation)
 * Creating tests
 * Workflow for new functions
 * Code style guide
