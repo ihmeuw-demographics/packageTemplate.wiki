@@ -47,6 +47,8 @@ Other useful expectations that are often used are:
 - `expect_warning`
 - `expect_silent` (use if you expect a function to be successful and report not messages)
 
+# Running tests
+
 Once you are ready to run the tests you can use `devtools::test()`, or use the Rstudio user interface to `Build > Test Package`.
 
 # More details
