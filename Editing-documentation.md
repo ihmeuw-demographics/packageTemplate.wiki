@@ -5,7 +5,7 @@ One of the benefits of using R packages, is that help files can provide useful g
 This is standard fare for any R user:
 ```
 library(ggplot2)
-help(geom_point)
+help(geom_point) # or ?geom_point
 ```
 
 As a developer, we generate these help files by using a handy package called [Roxygen2](https://roxygen2.r-lib.org/articles/roxygen2.html), which lets us put all the documentation in specially formatted comments right above the associated function in .R files.
@@ -36,6 +36,10 @@ Once you've saved this file with the Roxygen header, you can use the `devtools::
 Each `@` in the header is called a tag. Go [here](https://roxygen2.r-lib.org/articles/rd.html) to learn more about which tags exist.
 
 # Tips and best practices
+
+## Using markdown syntax
+
+The `ihmeuw-demographics` R packages are set up to use [Roxygen2 with markdown support](https://roxygen2.r-lib.org/articles/markdown.html). This makes it much easier to include links, format code, lists, etc.
 
 ## Order of tags in function headers
 
