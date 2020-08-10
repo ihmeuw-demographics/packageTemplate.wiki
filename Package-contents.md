@@ -1,12 +1,10 @@
-# Details
-
-Go [here](http://r-pkgs.had.co.nz/) for external introductory information on R package creation and structure.
+It is recommended that colleagues new to developing R packages skim the [R packages](http://r-pkgs.had.co.nz/) book by Hadley Wickham. The `ihmeuw-demographics` R packages generally follow the structure and style described in the book.
 
 # Basics
 
-An R package has the following structure:
+A quick review of the files and folders included in `ihmeuw-demographics` R packages is described below:
 
-- `.Rproj` : R project file. Open the R project in Rstudio to enter a workspace for editing your package. For more information on R projects go [here](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects).
+- `.Rproj` : R project file.
 - `R` : where R code goes for the functions in your package.
 - `man` : where `.Rd` documentation files go -- these files are what is rendered into standard R help pages for your package. See documentation section of this wiki for more.
 - `tests` : where tests live. See tests section of this wiki for more.
@@ -14,12 +12,12 @@ An R package has the following structure:
 - `inst` : installed files. Not used frequently. For more details, go [here](http://r-pkgs.had.co.nz/inst.html).
 - `data` : for `.rds` data files if you've included example data in your package.
 - `data-raw` : for code that generates `.rds` data files if you've included example data in your package.
-- `.github` : github actions.
+- `.github` : where [github action](https://docs.github.com/en/actions) files go.
 - `.Rbuildignore` : which files should be ignored when the package is built?
 - `.gitignore` : which files should be ignored by git?
 - `DESCRIPTION` : describes the package, authors, and package dependencies.
 - `LICENSE.md` : package license.
 - `NAMESPACE` : lists which packages or functions are imported or exported when the package is loaded into a workspace.
-- `README.md` : serves as a landing site for people who visit the package on github.
-- `_pkgdown.yml` : sets formatting, structure, and contents for `pkgdown` site.
+- `README.md` : serves as a landing page for people who visit the package on github.
+- `_pkgdown.yml` : sets formatting, structure, and contents for the `pkgdown` site.
 - `codecov.yml` : code for testing coverage badge -- should not need to modify.
