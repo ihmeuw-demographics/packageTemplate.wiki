@@ -71,6 +71,7 @@ as appropriate.
 - When referencing possible function argument values use single quotes. 'example_arg_value'.
 - When combining the function arguments and their values do something like '`col_stem`_start'.
 - When defining argument provide the input type (see formatting in addition example above).
+- To have a single help page cover multiple functions, use the `@rdname` tag.
 
 # pkgdown site
 
