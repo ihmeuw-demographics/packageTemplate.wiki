@@ -37,6 +37,10 @@ do_something_very_complicated("that", requires, many, arguments,
 
 Use commented lines of `-` to break up your file into chunks. In Rstudio, `ctrl` + `shift` + `r` can be used to create a new section like this.
 
+```
+# Section -----------------------------------------------------------------
+```
+
 # Assertions
 
 Assertions should be used to check that input arguments fit expected criteria.
@@ -65,13 +69,13 @@ Use the [assertable](https://cran.r-project.org/web/packages/assertable/index.ht
 
 For `ihmeuw-demographics` packages, use this guide for standardization of function names:
 
-**agg_*** for aggregation functions
+**`agg_*`** for aggregation functions
 
-**scale_*** for scaling functions
+**`scale_*`** for scaling functions
 
-**gen_*** for functions that append a new column to a data.table
+**`gen_*`** for functions that append a new column to a data.table
 
-*_to_* for functions that calculate conversions between one metric and another in vector form
+**`*_to_*`** for functions that calculate conversions between one metric and another in vector form
 
 # Helper functions
 
@@ -87,9 +91,6 @@ Numeric interval variables
 * Divide data into numeric intervals. There are additional expectations we have about these variables like the intervals should be contiguous, non-overlapping and/or start or end at a certain value.
 * Requires two columns to describe each interval, columns should be suffixed with "_start" and "_end" respectively.
 * Examples: age_start and age_end, year_start and year_end.
-
-# Equations
-
 
 # Using other R packages
 
