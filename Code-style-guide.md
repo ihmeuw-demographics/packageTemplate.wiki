@@ -90,6 +90,21 @@ Numeric interval variables
 
 # Equations
 
+
+# Using other R packages
+
+It can be useful to use other packages (like `ggplot2` or `assertable`) in our packages and sometimes we use our own demographics packages inside other demographics packages (like `demUtils` in `demCore`).
+
+Normally people are used to loading R packages like `library(package_name)` or accessing specific functions by using `package_name::function_name()`. In R packages you should mainly use `package_name::function_name()`, and make sure the package is added to dependencies in the DESCRIPTION file of the package.
+
+For remote dependencies (packages not on CRAN), follow this example in the DESCRIPTION file:
+```
+Imports:
+  demUtils
+Remotes:
+  ihmeuw-demographics/demUtils
+```
+
 # Using `data.table` in R packages
 
 Columns of `data.table`s used in R functions must be specified in a `R/globals.R` file in order to pass R CMD checks. [Here's](https://github.com/ihmeuw-demographics/demCore/blob/master/R/00_globals.R) an example from `demCore`.
