@@ -19,7 +19,7 @@ Example:
 #' @param x \[`numeric(1)`\] \cr A number
 #' @param y \[`numeric(1)`\] \cr A number
 #'
-#' @return The sum of \code{x} and \code{y}
+#' @return The sum of `x` and `y`
 #'
 #' @examples
 #' add(1, 1)
@@ -62,6 +62,16 @@ as appropriate.
 #' Example description extending over multiple lines. This is
 #' option 2: start description on new line after tag. In this
 #' case there's no need to indent by two spaces on new lines.
+```
+
+## Describing argument types
+
+Each argument should describe the expected type of variable (for example a single `integer(1)` vs an integer vector of any size `integer()` vs a data.table `data.table()`). The `\cr` creates a new line. 
+```
+#' @param x \[`numeric(1)`\] \cr 
+#'   A number
+#' @param y \[`numeric(1)`\] \cr 
+#'   A number
 ```
 
 ## Other tips
