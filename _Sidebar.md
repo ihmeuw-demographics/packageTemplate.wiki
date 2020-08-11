@@ -6,9 +6,7 @@
 * [Workflow for new functions](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Workflow-for-new-functions)
 * [Code style guide](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Code-style-guide)
 
-## Using `packageTemplate`
+## `packageTemplate`
 * [What needs to be updated from the template for each new package?](https://github.com/ihmeuw-demographics/packageTemplate/wiki/What-needs-to-be-updated-from-the-template-for-each-new-package%3F)
 * [Other potentially useful R package additions](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Other-potentially-useful-R-package-additions)
-
-## How `packageTemplate` was created
-* [Steps to create packageTemplate](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Steps-to-create-packageTemplate)
+* [How the template was created](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Steps-to-create-packageTemplate)
