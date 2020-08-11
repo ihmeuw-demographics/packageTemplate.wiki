@@ -41,6 +41,12 @@ Each `@` in the header is called a tag. Go [here](https://roxygen2.r-lib.org/art
 
 The `ihmeuw-demographics` R packages are set up to use [Roxygen2 with markdown support](https://roxygen2.r-lib.org/articles/markdown.html). This makes it much easier to include links, format code, lists, etc.
 
+## Equations
+
+Equations can be helpful to mathematically document what a function is doing. The `eqn` and `deqn` Roxygen functions can be used to display equations but complicated latex equations will only properly render on the `pkgdown` site and not the function help documentation.
+
+For the `ihmeuw-demographics` R packages we use latex syntax for functions where complicated equations are important to display correctly, like [`nSx_from_lx_nLx_Tx()`](https://github.com/ihmeuw-demographics/demCore/blob/master/R/survivorship_ratio.R), but for simpler equations we do not use latex syntax so that the equations are easy to interpret in the help documentation or the `pkgdown` site, like [generating the lifetable parameters](https://github.com/ihmeuw-demographics/demCore/blob/master/R/gen_lifetable_parameters.R).
+
 ## Order of tags in function headers
 
 We suggest to include all tags in the order they appear in rendered help pages, followed by...
