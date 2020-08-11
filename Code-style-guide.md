@@ -79,9 +79,9 @@ For `ihmeuw-demographics` packages, use this guide for standardization of functi
 
 # Helper functions
 
-When a single step is shared across multiple functions in a package, or is repeated multiple times within a single function, it is best practice to write a small helper function to perform that task. In this case, the helper function does not need to be exported with the `@export` Roxygen tag.
+When a single step is shared across multiple functions in a package, or is repeated multiple times within a single function, it is best practice to write a small helper function to perform that task. The helper function may not need to be exported from the package with the `@export` Roxygen tag if it is specific to the package.
 
-For an example, see [`demCore::determine_age_int()`](https://github.com/ihmeuw-demographics/demCore/blob/master/R/survivorship_ratio.R#L319).
+[`demUtils::assert_is_unique_dt`](https://github.com/ihmeuw-demographics/demUtils/blob/master/R/assert_is_unique_dt.R) is an example of a exported function and [`demCore::determine_age_int()`](https://github.com/ihmeuw-demographics/demCore/blob/master/R/survivorship_ratio.R#L319) is an example of a non-exported function.
 
 # Data formatting
 
