@@ -79,6 +79,10 @@ For `ihmeuw-demographics` packages, use this guide for standardization of functi
 
 # Helper functions
 
+When a single step is shared across multiple functions in a package, or is repeated multiple times within a single function, it is best practice to write a small helper function to perform that task. In this case, the helper function does not need to be exported with the `@export` Roxygen tag.
+
+For an example, see `demCore::determine_age_int()` [here](https://github.com/ihmeuw-demographics/demCore/blob/master/R/survivorship_ratio.R#L319).
+
 # Data formatting
 
 Data is always expected to be in "long" format with variables describing each unique row in the dataset.
