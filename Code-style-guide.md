@@ -33,6 +33,8 @@ do_something_very_complicated("that", requires, many, arguments,
                               )
 ```
 
+See the vignettes section below for an exception to long lines in markdown documents.
+
 ## Internal structure
 
 Use commented lines of `-` to break up your file into chunks. In Rstudio, `ctrl` + `shift` + `r` can be used to create a new section like this.
@@ -113,3 +115,55 @@ Remotes:
 # Using `data.table` in R packages
 
 Columns of `data.table`s used in R functions must be specified in a `R/globals.R` file in order to pass R CMD checks. [Here's](https://github.com/ihmeuw-demographics/demCore/blob/master/R/00_globals.R) an example from `demCore`.
+
+# Vignettes
+
+## Long lines
+
+In vignettes and other markdown documents our recommended practice is to include only one sentence on each line rather than restricting to 80 characters per line. This makes it easier to maintain and see differences because spacing won't need to change with each change to the content.
+
+```
+# Good
+This is sentence 1 of the first paragraph.
+This is sentence 2 of the first paragraph.
+
+This is sentence 1 of the second paragraph.
+This is sentence 2 of the second paragraph.
+
+
+# Bad
+This is sentence 1 of the first paragraph. This is sentence 2 
+of the first paragraph.
+
+This is sentence 1 of the second paragraph. This is sentence 2 
+of the second paragraph.
+```
+
+## Creating a new vignette
+
+Use the `usethis::use_vignette` function to create new vignettes in R packages.
+
+For example `usethis::use_vignette("how-to-do-stuff", "How to do stuff")` creates a file in `vignettes/how-to-do-stuff.Rmd` that looks like this:
+
+````
+---
+title: "How to do stuff"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{How to do stuff}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(packageTemplate)
+```
+
+````
