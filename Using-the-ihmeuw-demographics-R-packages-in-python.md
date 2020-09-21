@@ -21,6 +21,7 @@ demInternal.send_slack_message("test", channel = "@{}".format(os.getenv("USER"))
 
 # example using function that returns a R data.frame that can be converted to a 
 # pandas data.frame
+# from https://rpy2.github.io/doc/latest/html/pandas.html
 from rpy2.robjects import pandas2ri
 location_hierarchy = demInternal.get_locations()
 with ro.conversion.localconverter(ro.default_converter + ro.pandas2ri.converter):
