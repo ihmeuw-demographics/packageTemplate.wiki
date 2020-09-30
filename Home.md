@@ -3,6 +3,7 @@
 * [Editing documentation](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Editing-documentation)
 * [Creating tests](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Creating-tests)
 * [Including data](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Including-data)
+* [Including python code](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Adding-Python-functions-to-an-R-package)
 * [Workflow for new functions](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Workflow-for-new-functions)
 * [Code style guide](https://github.com/ihmeuw-demographics/packageTemplate/wiki/Code-style-guide)
 
