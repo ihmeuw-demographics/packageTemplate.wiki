@@ -91,7 +91,7 @@ Data is always expected to be in "long" format with variables describing each un
 
 Categorical variables
 * Divide data into discrete categories
-* Examples: location, sex, race, income groupings
+* Examples: location, sex, race, income groupings, year
 
 Numeric interval variables
 * Divide data into numeric intervals. There are additional expectations we have about these variables like the intervals should be contiguous, non-overlapping and/or start or end at a certain value.
