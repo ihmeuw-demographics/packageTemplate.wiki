@@ -53,6 +53,20 @@ Once you are ready to run the tests you can use `devtools::test()`, or use the R
 
 While you are developing new tests, it may also be helpful to run a single test, instead of testing the whole package. You can run bits of a test file interactively the same way you would with any R code.
 
+# Documenting tests
+
+For more complicated testing it can be helpful to include a brief description of the inputs, expected outputs, expected functionality, etc. so that reviewers and future developers can get a quick sense of each test case
+
+```
+# Aggregate categorical variable with varying interval id cols ------------
+
+# Inputs:
+# - males: 5-calendar-year interval and 5-year age groups
+# - females: 1-calendar-year interval and 1-year age groups
+# Output:
+# - all sexes combined: 5 calendar-year interval and 5-year age groups
+```
+
 # More details
 
 For external documentation with more details about testing, go [here](http://r-pkgs.had.co.nz/tests.html).
