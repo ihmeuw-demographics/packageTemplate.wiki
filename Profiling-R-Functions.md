@@ -14,7 +14,7 @@ profvis returns an interactive graphical interface that tells us how much time w
 
 ## bench
 
-See the Advanced R section on [microbenchmarking](https://adv-r.hadley.nz/perf-measure.html#microbenchmarking). Microbenchmarking is basically measuring the performance of a small piece of code. This can be helpful when comparing how well different ways of doing the same task perform (time, memory, etc.).
+See the Advanced R section on [microbenchmarking](https://adv-r.hadley.nz/perf-measure.html#microbenchmarking). Microbenchmarking is basically measuring the performance of a small piece of code. This can be helpful when comparing how well different ways of doing the same task perform (time, memory, etc.). The [bench R package](https://bench.r-lib.org/) is a useful tool for doing microbenchmarking in R
 
 Below compares two different ways of checking if a vector `x` has any NAs. This shows that the `assertive::is_not_na` function is much slower.
 
