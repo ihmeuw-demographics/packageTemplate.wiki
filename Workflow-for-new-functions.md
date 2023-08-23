@@ -13,5 +13,4 @@ To add new function to the `ihmeuw-demographics` packages, a developer should fo
 8. Submit a pull request on [github](http://r-pkgs.had.co.nz/git.html).
     - Get at least 1 approval, and repeat any of the above steps as appropriate.
 9. Merge your PR into the master branch. This will trigger the github action checks and evaluation of test coverage. The pkgdown site will also be automatically updated.
-
-~~10. Propagate changes to `docker-base` and/or `docker-internal`.~~
+10. ~~Propagate changes to `docker-base` and/or `docker-internal`.~~
